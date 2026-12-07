@@ -1,22 +1,34 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "baseline": "2026-11-09",
- "changes": [],
- "law_changes": [],
+ "changes": [
+  "Constituicao (CF/88): NEW amending act listed by the Senado: Emenda Constitucional 142 de 03/12/2026",
+  "Constituicao (CF/88): art. 7 text changed",
+  "Constituicao (CF/88): art. 201 text changed",
+  "ADCT: NEW amending act listed by the Senado: Emenda Constitucional 142 de 03/12/2026",
+  "ADCT: art. 10 text changed"
+ ],
+ "law_changes": [
+  "Constituicao (CF/88): NEW amending act listed by the Senado: Emenda Constitucional 142 de 03/12/2026",
+  "Constituicao (CF/88): art. 7 text changed",
+  "Constituicao (CF/88): art. 201 text changed",
+  "ADCT: NEW amending act listed by the Senado: Emenda Constitucional 142 de 03/12/2026",
+  "ADCT: art. 10 text changed"
+ ],
  "dou_mentions": [],
  "errors": [
-  "DOU 'Lei Complementar nº 150': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+Complementar+n%C2%BA+150%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Consolidação das Leis do Trabalho': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Consolida%C3%A7%C3%A3o+das+Leis+do+Trabalho%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Decreto-Lei nº 5.452': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Decreto-Lei+n%C2%BA+5.452%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Emenda Constitucional': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Emenda+Constitucional%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 8.213': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+8.213%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'salário-maternidade': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22sal%C3%A1rio-maternidade%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 11.770': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+11.770%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'licença-maternidade': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22licen%C3%A7a-maternidade%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 9.029': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+9.029%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 8.112': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+8.112%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 14.457': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+14.457%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 15.371': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+15.371%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-  "DOU 'Lei nº 15.415': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+15.415%22&s=todos&exactDate=personalizado&publishFrom=22-11-2026&publishTo=30-11-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+  "DOU 'Lei Complementar nº 150': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+Complementar+n%C2%BA+150%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Consolidação das Leis do Trabalho': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Consolida%C3%A7%C3%A3o+das+Leis+do+Trabalho%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Decreto-Lei nº 5.452': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Decreto-Lei+n%C2%BA+5.452%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Emenda Constitucional': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Emenda+Constitucional%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 8.213': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+8.213%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'salário-maternidade': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22sal%C3%A1rio-maternidade%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 11.770': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+11.770%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'licença-maternidade': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22licen%C3%A7a-maternidade%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 9.029': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+9.029%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 8.112': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+8.112%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 14.457': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+14.457%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 15.371': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+15.371%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+  "DOU 'Lei nº 15.415': Server error '502 Bad Gateway' for url 'https://www.in.gov.br/consulta/-/buscar/dou?q=%22Lei+n%C2%BA+15.415%22&s=todos&exactDate=personalizado&publishFrom=29-11-2026&publishTo=07-12-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
  ]
 }
